@@ -1,0 +1,11 @@
+credentials.json
+rating_message.json
+last_places.json
+last_rating_core.txt
+last_rating_text.txt
+movements.json
+new_users.json
+rating.png
+__pycache__/
+*.pyc
+.env
